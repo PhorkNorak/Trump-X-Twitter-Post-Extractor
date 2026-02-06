@@ -1,0 +1,67 @@
+[
+    {
+        "domain": ".x.com",
+        "expirationDate": 1804951595.895073,
+        "hostOnly": false,
+        "httpOnly": true,
+        "name": "auth_token",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "YOUR_AUTH_TOKEN_HERE"
+    },
+    {
+        "domain": ".x.com",
+        "expirationDate": 1770400563.683668,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "gt",
+        "path": "/",
+        "sameSite": null,
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "YOUR_GT_TOKEN_HERE"
+    },
+    {
+        "domain": ".x.com",
+        "expirationDate": 1804951563.557863,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "guest_id",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "YOUR_GUEST_ID_HERE"
+    },
+    {
+        "domain": ".x.com",
+        "expirationDate": 1801927710.748982,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "twid",
+        "path": "/",
+        "sameSite": "no_restriction",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "YOUR_TWID_HERE"
+    },
+    {
+        "domain": ".x.com",
+        "expirationDate": 1804951595.895073,
+        "hostOnly": false,
+        "httpOnly": false,
+        "name": "ct0",
+        "path": "/",
+        "sameSite": "lax",
+        "secure": true,
+        "session": false,
+        "storeId": null,
+        "value": "YOUR_CT0_TOKEN_HERE"
+    }
+]
